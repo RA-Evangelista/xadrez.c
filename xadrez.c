@@ -1,10 +1,8 @@
 /*
  * Desafio: Movimentação de Peças de Xadrez (Nível Mestre)
- * Arquivo: xadrez.c
- *
- * Objetivo: Implementar todos os níveis.
- * Nível Novato: Torre (for), Bispo (while), Rainha (do-while) - Agora substituídos.
- * Nível Aventureiro: Cavalo (aninhado simples) - Agora substituído.
+ * Arquivo: xadrez.
+ * Nível Novato: Torre (for), Bispo (while), Rainha (do-while)
+ * Nível Aventureiro: Cavalo (aninhado simples)
  * Nível Mestre:
  * 1. Usar Recursividade para Torre, Bispo e Rainha.
  * 2. Usar Loops Aninhados para o Bispo.
